@@ -25,7 +25,7 @@
 
 Install the required dependency:
 
-pip install requests
+- - pip install requests
 
 ---
 
@@ -33,7 +33,7 @@ pip install requests
 
 Run the script with a Facebook URL:
 
-python main.py "FACEBOOK_URL"
+- - python main.py "FACEBOOK_URL"
 
 The script will attempt to extract a numeric ID and print the result.
 
